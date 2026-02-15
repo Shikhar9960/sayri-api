@@ -12,6 +12,7 @@ console.log(PORT)
 const app = express()
 
 app.use(cors())
+app.use(express.static('dist'))
 
 app.get('/',(req,res)=>{
     res.send("This is the home page url")
